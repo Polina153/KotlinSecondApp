@@ -1,4 +1,4 @@
-package com.example.kotlinsecondapp
+package com.example.kotlinsecondapp.github
 
 data class User(
     val login: String,

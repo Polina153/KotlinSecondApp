@@ -7,6 +7,12 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.example.kotlinsecondapp.github.GitHubApi
+import com.example.kotlinsecondapp.github.User
+import com.example.kotlinsecondapp.github.UserAdapter
+import com.example.kotlinsecondapp.rickandmorty.CharacterAdapter
+import com.example.kotlinsecondapp.rickandmorty.CharactersResponse
+import com.example.kotlinsecondapp.rickandmorty.RickAndMortyApi
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Call
@@ -79,7 +85,7 @@ class MainActivity : AppCompatActivity() {
             })
         }
 
-    /*private fun fetchUsers() {
+/*    private fun fetchUsers() {
         val logging = HttpLoggingInterceptor().apply {
             level = HttpLoggingInterceptor.Level.BASIC
         }

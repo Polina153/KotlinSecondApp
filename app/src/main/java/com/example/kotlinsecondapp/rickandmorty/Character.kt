@@ -1,4 +1,4 @@
-package com.example.kotlinsecondapp
+package com.example.kotlinsecondapp.rickandmorty
 
 data class Character(
     val id: Int,

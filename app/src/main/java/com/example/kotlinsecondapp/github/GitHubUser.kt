@@ -1,4 +1,4 @@
-package com.example.kotlinsecondapp
+package com.example.kotlinsecondapp.github
 
 import android.os.Parcelable
 import com.google.gson.annotations.Expose
